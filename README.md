@@ -1,21 +1,28 @@
-# 💫 About Me:
-🚧 I’m currently working on<br><br>I’m deeply engaged in several Machine Learning (ML) applications while advancing my journey as an aspiring quant. This includes a number of algorithmic trading projects that are, understandably, kept private. However, I’m always open to collaboration on the projects showcased on my profile and any exciting future endeavors.<br><br>🤝 I’m looking to collaborate on<br><br>I’m interested in collaborating on projects that involve quant finance, mathematical challenges, or anything that leverages computational power. Additionally, I have a strong interest in ML and neural networks, and I’m eager to team up with others who share this passion.<br><br>🙌 I’m looking for help with<br><br>While I have a solid background in Python, I’m currently focused on mastering C++. I’d greatly appreciate any guidance or resources that could assist me in this endeavor.<br><br>🌱 I’m currently learning<br><br>I’m immersing myself in C++ to enhance my capabilities, particularly in the context of my quant finance projects. I’m also open to expanding my knowledge in any area related to mathematics.<br><br>💬 Ask me about<br><br>Feel free to ask me about Machine Learning, neural networks, Python, or anything within the realm of quant finance. I’m always happy to share insights and engage in discussions on these topics.
+<pre>
+clk  ─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─
+      └─┘ └─┘ └─┘ └─┘ └─┘ └─┘ └─┘ └─┘
+ack  ───────────┐           ┌─────────
+                └───────────┘
+</pre>
 
+building **Numatix** and **Taipan** (a statically verified trading DSL targeting a Rust graph IR, backed by Z3 and Lean).
 
-## 🌐 Socials:
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Ansdrake10) 
+applied math, trading systems, digital design, FPGAs, and hardware.
+mostly Rust, C++, Python, OCaml / Hardcaml, and Verilog.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Celery](https://img.shields.io/badge/celery-%23a9cc54.svg?style=for-the-badge&logo=celery&logoColor=ddf4a4) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Jinja](https://img.shields.io/badge/jinja-white.svg?style=for-the-badge&logo=jinja&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Ansidrake&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Ansidrake&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Ansidrake&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+if you're building something interesting → [@Ansdrake10](https://x.com/Ansdrake10)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<br/>
 
----
-[![](https://visitcount.itsvg.in/api?id=Ansidrake&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="left">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ansidrake&theme=github_dark" alt="Contribution overview" />
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="left">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Ansidrake&show_icons=true&include_all_commits=true&bg_color=0d1117&border_color=21262d&title_color=e6edf3&text_color=8b949e&icon_color=e6edf3&ring_color=e6edf3" alt="GitHub stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansidrake&layout=compact&bg_color=0d1117&border_color=21262d&title_color=e6edf3&text_color=8b949e" alt="Top languages" />
+</p>
+
+<p align="left">
+  <img height="150" src="https://streak-stats.demolab.com?user=Ansidrake&background=0d1117&border=21262d&stroke=21262d&ring=e6edf3&fire=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=e6edf3&sideLabels=8b949e&dates=8b949e" alt="GitHub streak" />
+</p>
