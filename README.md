@@ -4,7 +4,7 @@ applied math, trading systems, digital design, FPGAs, and hardware. Rust, C++, P
 
 building **Numatix** (systematic trading infrastructure) and **Taipan**, a trading DSL compiling to a Rust graph IR, with hardware next. Z3 checks strategy logic at compile time, Lean and Quint prove the core invariants, and Hypothesis stresses runtime behavior.
 
-if you're building something interesting → [@Ansdrake10](https://x.com/Ansidrake10)
+if you're building something interesting → [@Ansidrake10](https://x.com/Ansidrake10)
 
 ---
 
